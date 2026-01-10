@@ -1,0 +1,56 @@
+.todoform {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  width: 600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  display: flex;
+}
+.todoinput {
+  width: 500px;
+  display: block;
+  border: none;
+  color: black;
+  font-size: 16px;
+}
+.todoinput:focus {
+  outline: none;
+}
+.todobutton {
+  background-color: #f7ca18;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.todobutton:hover {
+  background-color: #f7ca18;
+}
+.todobutton:active {
+  background-color: #e6b914;
+}
+.todobutton:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #f7ca18;
+}
+.todobutton:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+.todobutton:disabled:hover {
+  background-color: #cccccc;
+}
+.todobutton:disabled:active {
+  background-color: #cccccc;
+}
+.todobutton:disabled:focus {
+  box-shadow: none;
+}
+.todoinputcontainer {
+  display: flex;
+}

@@ -1,0 +1,9 @@
+.Header {
+  background-color: #f7c818;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  color: black;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
